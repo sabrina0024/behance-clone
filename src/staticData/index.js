@@ -82,7 +82,7 @@ const adData = [
 ];
 
 // Post Card Images
-import postImage1 from "../assets/images/postImage/image-0.png";
+import postImage1 from "../assets/images/postImage/Image-0.png";
 import postImage2 from "../assets/images/postImage/Image-1.png";
 import postImage3 from "../assets/images/postImage/Image-2.png";
 import postImage4 from "../assets/images/postImage/Image-3.png";
